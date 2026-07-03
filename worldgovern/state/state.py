@@ -22,3 +22,20 @@ class State:
     """
     Economic State of nation.
     """
+
+    def __str__(self) -> str:
+        """
+        Return a formatted report of the nation's current state.
+
+        Returns
+        -------
+        str
+            Pretty printed state report.
+        """
+        return (
+            "══════════════════════════════════════\n"
+            f"         {self.name.upper()}\n"
+            "══════════════════════════════════════\n"
+            f"{self.economic_state}\n"
+            "══════════════════════════════════════"
+        )
