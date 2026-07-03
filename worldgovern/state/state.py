@@ -18,11 +18,6 @@ class State:
     Name of nation.
     """
 
-    population: int
-    """
-    Population of nation.
-    """
-
     economic_state: EconomicState
     """
     Economic State of nation.
